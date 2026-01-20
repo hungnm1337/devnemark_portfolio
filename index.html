@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Nemark Dev Office - Đội ngũ phát triển phần mềm chuyên nghiệp với 7 thành viên tài năng">
+  <title>Nemark Dev Office | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">NEMARK<span style="color: var(--text-secondary)">.dev</span></a>
+        <ul class="nav-links">
+          <li><a href="#home">Trang chủ</a></li>
+          <li><a href="#about">Giới thiệu</a></li>
+          <li><a href="#team">Đội ngũ</a></li>
+          <li><a href="#skills">Công nghệ</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+        <div class="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">🚀 Welcome to Nemark</span>
+        <h1>
+          Building <span class="gradient-text">Digital</span><br>
+          Excellence Together
+        </h1>
+        <p>
+          Đội ngũ phát triển phần mềm chuyên nghiệp với đam mê công nghệ và cam kết mang đến những giải pháp sáng tạo,
+          hiệu quả nhất.
+        </p>
+        <div class="hero-buttons">
+          <a href="#team" class="btn btn-primary">
+            <i class="fas fa-users"></i> Gặp gỡ đội ngũ
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fas fa-envelope"></i> Liên hệ ngay
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image" data-animate>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop"
+            alt="Team working">
+        </div>
+        <div class="about-content" data-animate data-delay="200">
+          <h2>Về <span class="gradient-text">Nemark Dev</span></h2>
+          <p>
+            Nemark Dev Office là văn phòng phát triển phần mềm với đội ngũ 7 thành viên tài năng, chuyên môn đa dạng từ
+            Frontend, Backend đến DevOps.
+          </p>
+          <p>
+            Chúng tôi tin rằng công nghệ có thể thay đổi thế giới - từng dòng code một. Với sự đam mê và không ngừng học
+            hỏi, đội ngũ Nemark cam kết mang đến những sản phẩm chất lượng cao, đáp ứng mọi nhu cầu của khách hàng.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number" data-count="7">7+</div>
+              <div class="stat-label">Thành viên</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="50">50+</div>
+              <div class="stat-label">Dự án</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="30">30+</div>
+              <div class="stat-label">Khách hàng</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section id="team" class="section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Đội Ngũ</span>
+        <h2 class="section-title">Gặp gỡ <span class="gradient-text">team</span> của chúng tôi</h2>
+        <p class="section-subtitle">7 thành viên với chuyên môn đa dạng, sẵn sàng biến ý tưởng của bạn thành hiện thực
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <!-- Member 1: Nguyễn Vy Anh -->
+        <a href="members/nguyen-vy-anh.html" class="team-card" data-animate>
+          <div class="team-card-image">
+            <img src="https://i.pravatar.cc/400?img=1" alt="Nguyễn Vy Anh">
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-card-content">
+            <h3>Nguyễn Vy Anh</h3>
+            <span class="team-card-role">Business Analyst / QA Tester</span>
+            <p>4 tháng kinh nghiệm Software Tester Intern. Expertise về testing, requirements analysis và Jira.</p>
+            <div class="team-card-skills">
+              <span class="skill-tag">Testing</span>
+              <span class="skill-tag">Jira</span>
+              <span class="skill-tag">BA</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Member 2: Trần Đình Khải -->
+        <a href="members/khai.html" class="team-card" data-animate data-delay="100">
+          <div class="team-card-image">
+            <img src="https://i.pravatar.cc/400?img=3" alt="Trần Đình Khải">
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-card-content">
+            <h3>Trần Đình Khải</h3>
+            <span class="team-card-role">Backend Developer</span>
+            <p>Full-stack Developer với expertise về ASP.NET Core, SQL Server và Next.js.</p>
+            <div class="team-card-skills">
+              <span class="skill-tag">ASP.NET Core</span>
+              <span class="skill-tag">SQL Server</span>
+              <span class="skill-tag">Next.js</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Member 3: Nguyễn Mạnh Hùng -->
+        <a href="members/hung-nm.html" class="team-card" data-animate data-delay="200">
+          <div class="team-card-image">
+            <img
+              src="https://avatars.githubusercontent.com/u/211524139?s=400&u=8c0f6de02e34df480a740628bafb72b5c8587426&v=4"
+              alt="Nguyễn Mạnh Hùng">
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-card-content">
+            <h3>Nguyễn Mạnh Hùng</h3>
+            <span class="team-card-role">Team Leader & Software Developer</span>
+            <p>Lead team 3 developers tại Nemark. Expertise về .NET Core, Angular 18 và SQL Server.</p>
+            <div class="team-card-skills">
+              <span class="skill-tag">.NET Core</span>
+              <span class="skill-tag">Angular</span>
+              <span class="skill-tag">SQL Server</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Member 4: Lê Khánh Duy -->
+        <a href="members/le-khanh-duy.html" class="team-card" data-animate data-delay="300">
+          <div class="team-card-image">
+            <img src="https://i.pravatar.cc/400?img=11" alt="Lê Khánh Duy">
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-card-content">
+            <h3>Lê Khánh Duy</h3>
+            <span class="team-card-role">Front-end Developer</span>
+            <p>Front-end Developer tại Nemark. Expertise về ReactJS, Angular và Node.js. GPA 7.1/10 FPT University.</p>
+            <div class="team-card-skills">
+              <span class="skill-tag">ReactJS</span>
+              <span class="skill-tag">Angular</span>
+              <span class="skill-tag">Node.js</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Member 5: Nguyễn Đình Quang -->
+        <a href="members/nguyen-dinh-quang.html" class="team-card" data-animate data-delay="400">
+          <div class="team-card-image">
+            <img src="https://i.pravatar.cc/400?img=12" alt="Nguyễn Đình Quang">
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-card-content">
+            <h3>Nguyễn Đình Quang</h3>
+            <span class="team-card-role">Software Developer</span>
+            <p>Backend Developer với expertise về Node.js, Java và SQL. Intern tại FPT Software.</p>
+            <div class="team-card-skills">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Member 6: Trần Trung Kiên -->
+        <a href="members/tran-trung-kien.html" class="team-card" data-animate data-delay="500">
+          <div class="team-card-image">
+            <img src="https://i.pravatar.cc/400?img=14" alt="Trần Trung Kiên">
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-card-content">
+            <h3>Trần Trung Kiên</h3>
+            <span class="team-card-role">Fullstack Developer</span>
+            <p>Fullstack Developer tại Nemark. Expertise về React, Next.js, Cypress. Kinh nghiệm TECHLEAD với clients
+              Thụy Điển.</p>
+            <div class="team-card-skills">
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Next.js</span>
+              <span class="skill-tag">Cypress</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Member 7: Vũ Công Thắng -->
+        <a href="members/vu-cong-thang.html" class="team-card" data-animate data-delay="600">
+          <div class="team-card-image">
+            <img src="https://i.pravatar.cc/400?img=15" alt="Vũ Công Thắng">
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-card-content">
+            <h3>Vũ Công Thắng</h3>
+            <span class="team-card-role">Backend .NET Developer</span>
+            <p>Backend Developer với expertise về ASP.NET, Java và PHP. Intern tại FPT Software Academy.</p>
+            <div class="team-card-skills">
+              <span class="skill-tag">ASP.NET</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">SQL Server</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills/Technologies Section -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Công Nghệ</span>
+        <h2 class="section-title">Công nghệ chúng tôi <span class="gradient-text">sử dụng</span></h2>
+        <p class="section-subtitle">Stack công nghệ hiện đại, luôn cập nhật với xu hướng mới nhất</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-item" data-animate>
+          <div class="skill-icon">⚛️</div>
+          <span class="skill-name">React</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="50">
+          <div class="skill-icon">📗</div>
+          <span class="skill-name">Vue.js</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="100">
+          <div class="skill-icon">🟢</div>
+          <span class="skill-name">Node.js</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="150">
+          <div class="skill-icon">🐍</div>
+          <span class="skill-name">Python</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="200">
+          <div class="skill-icon">☕</div>
+          <span class="skill-name">Java</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="250">
+          <div class="skill-icon">🔷</div>
+          <span class="skill-name">TypeScript</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="300">
+          <div class="skill-icon">🐘</div>
+          <span class="skill-name">PostgreSQL</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="350">
+          <div class="skill-icon">🍃</div>
+          <span class="skill-name">MongoDB</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="400">
+          <div class="skill-icon">🐳</div>
+          <span class="skill-name">Docker</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="450">
+          <div class="skill-icon">☸️</div>
+          <span class="skill-name">Kubernetes</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="500">
+          <div class="skill-icon">☁️</div>
+          <span class="skill-name">AWS</span>
+        </div>
+        <div class="skill-item" data-animate data-delay="550">
+          <div class="skill-icon">📱</div>
+          <span class="skill-name">React Native</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Liên Hệ</span>
+        <h2 class="section-title">Hãy <span class="gradient-text">kết nối</span> với chúng tôi</h2>
+        <p class="section-subtitle">Bạn có dự án cần triển khai? Hãy liên hệ ngay để được tư vấn miễn phí</p>
+      </div>
+
+      <div style="text-align: center;" data-animate>
+        <a href="mailto:contact@nemark.dev" class="btn btn-primary" style="font-size: 1.25rem; padding: 18px 48px;">
+          <i class="fas fa-paper-plane"></i> Gửi Email Ngay
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">NEMARK<span style="color: var(--text-secondary)">.dev</span></a>
+          <p>Đội ngũ phát triển phần mềm chuyên nghiệp với đam mê công nghệ và cam kết mang đến giải pháp tốt nhất.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Điều hướng</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="#about">Giới thiệu</a></li>
+            <li><a href="#team">Đội ngũ</a></li>
+            <li><a href="#skills">Công nghệ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Dịch vụ</h4>
+          <ul class="footer-links">
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Mobile Apps</a></li>
+            <li><a href="#">Cloud Solutions</a></li>
+            <li><a href="#">Consulting</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Liên hệ</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:contact@nemark.dev">contact@nemark.dev</a></li>
+            <li><a href="tel:+84123456789">+84 123 456 789</a></li>
+            <li><a href="#">Hà Nội, Việt Nam</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nemark Dev Office. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
