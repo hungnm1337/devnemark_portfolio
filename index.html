@@ -95,7 +95,7 @@
     </div>
   </section>
 
-  <!-- Team Section -->
+  <!-- Team Section - Org Tree -->
   <section id="team" class="section">
     <div class="container">
       <div class="section-header" data-animate>
@@ -105,135 +105,95 @@
         </p>
       </div>
 
-      <div class="team-grid">
-        <!-- Member 1: Nguyễn Vy Anh -->
-        <a href="members/nguyen-vy-anh.html" class="team-card" data-animate>
-          <div class="team-card-image">
-            <img src="https://i.pravatar.cc/400?img=1" alt="Nguyễn Vy Anh">
-            <div class="team-card-overlay"></div>
-          </div>
-          <div class="team-card-content">
-            <h3>Nguyễn Vy Anh</h3>
-            <span class="team-card-role">Business Analyst / QA Tester</span>
-            <p>4 tháng kinh nghiệm Software Tester Intern. Expertise về testing, requirements analysis và Jira.</p>
-            <div class="team-card-skills">
-              <span class="skill-tag">Testing</span>
-              <span class="skill-tag">Jira</span>
-              <span class="skill-tag">BA</span>
+      <!-- Org Tree Structure -->
+      <div class="org-tree">
+        <!-- Leader - Top of tree -->
+        <div class="org-level org-level-leader">
+          <a href="members/hung-nm.html" class="org-node org-node-leader" data-animate>
+            <div class="org-avatar">
+              <img
+                src="https://avatars.githubusercontent.com/u/211524139?s=400&u=8c0f6de02e34df480a740628bafb72b5c8587426&v=4"
+                alt="Nguyễn Mạnh Hùng">
             </div>
-          </div>
-        </a>
+            <div class="org-info">
+              <h3>Nguyễn Mạnh Hùng</h3>
+              <span class="org-role">Team Leader</span>
+            </div>
+          </a>
+        </div>
 
-        <!-- Member 2: Trần Đình Khải -->
-        <a href="members/khai.html" class="team-card" data-animate data-delay="100">
-          <div class="team-card-image">
-            <img src="https://i.pravatar.cc/400?img=3" alt="Trần Đình Khải">
-            <div class="team-card-overlay"></div>
-          </div>
-          <div class="team-card-content">
-            <h3>Trần Đình Khải</h3>
-            <span class="team-card-role">Backend Developer</span>
-            <p>Full-stack Developer với expertise về ASP.NET Core, SQL Server và Next.js.</p>
-            <div class="team-card-skills">
-              <span class="skill-tag">ASP.NET Core</span>
-              <span class="skill-tag">SQL Server</span>
-              <span class="skill-tag">Next.js</span>
-            </div>
-          </div>
-        </a>
+        <!-- Connector line from leader -->
+        <div class="org-connector org-connector-vertical"></div>
+        <div class="org-connector org-connector-horizontal"></div>
 
-        <!-- Member 3: Nguyễn Mạnh Hùng -->
-        <a href="members/hung-nm.html" class="team-card" data-animate data-delay="200">
-          <div class="team-card-image">
-            <img
-              src="https://avatars.githubusercontent.com/u/211524139?s=400&u=8c0f6de02e34df480a740628bafb72b5c8587426&v=4"
-              alt="Nguyễn Mạnh Hùng">
-            <div class="team-card-overlay"></div>
-          </div>
-          <div class="team-card-content">
-            <h3>Nguyễn Mạnh Hùng</h3>
-            <span class="team-card-role">Team Leader & Software Developer</span>
-            <p>Lead team 3 developers tại Nemark. Expertise về .NET Core, Angular 18 và SQL Server.</p>
-            <div class="team-card-skills">
-              <span class="skill-tag">.NET Core</span>
-              <span class="skill-tag">Angular</span>
-              <span class="skill-tag">SQL Server</span>
+        <!-- Team Members - Bottom level -->
+        <div class="org-level org-level-members">
+          <!-- Member 1: Vy Anh -->
+          <a href="members/nguyen-vy-anh.html" class="org-node" data-animate data-delay="100">
+            <div class="org-avatar">
+              <img src="vianh.jpg" alt="Nguyễn Vy Anh">
             </div>
-          </div>
-        </a>
+            <div class="org-info">
+              <h3>Vy Anh</h3>
+              <span class="org-role">BA / QA</span>
+            </div>
+          </a>
 
-        <!-- Member 4: Lê Khánh Duy -->
-        <a href="members/le-khanh-duy.html" class="team-card" data-animate data-delay="300">
-          <div class="team-card-image">
-            <img src="https://i.pravatar.cc/400?img=11" alt="Lê Khánh Duy">
-            <div class="team-card-overlay"></div>
-          </div>
-          <div class="team-card-content">
-            <h3>Lê Khánh Duy</h3>
-            <span class="team-card-role">Front-end Developer</span>
-            <p>Front-end Developer tại Nemark. Expertise về ReactJS, Angular và Node.js. GPA 7.1/10 FPT University.</p>
-            <div class="team-card-skills">
-              <span class="skill-tag">ReactJS</span>
-              <span class="skill-tag">Angular</span>
-              <span class="skill-tag">Node.js</span>
+          <!-- Member 2: Khải -->
+          <a href="members/khai.html" class="org-node" data-animate data-delay="150">
+            <div class="org-avatar">
+              <img src="https://i.pravatar.cc/400?img=3" alt="Trần Đình Khải">
             </div>
-          </div>
-        </a>
+            <div class="org-info">
+              <h3>Đình Khải</h3>
+              <span class="org-role">Backend</span>
+            </div>
+          </a>
 
-        <!-- Member 5: Nguyễn Đình Quang -->
-        <a href="members/nguyen-dinh-quang.html" class="team-card" data-animate data-delay="400">
-          <div class="team-card-image">
-            <img src="https://i.pravatar.cc/400?img=12" alt="Nguyễn Đình Quang">
-            <div class="team-card-overlay"></div>
-          </div>
-          <div class="team-card-content">
-            <h3>Nguyễn Đình Quang</h3>
-            <span class="team-card-role">Software Developer</span>
-            <p>Backend Developer với expertise về Node.js, Java và SQL. Intern tại FPT Software.</p>
-            <div class="team-card-skills">
-              <span class="skill-tag">Node.js</span>
-              <span class="skill-tag">Java</span>
-              <span class="skill-tag">SQL</span>
+          <!-- Member 3: Duy -->
+          <a href="members/le-khanh-duy.html" class="org-node" data-animate data-delay="200">
+            <div class="org-avatar">
+              <img src="https://avatars.githubusercontent.com/u/189087348?v=4" alt="Lê Khánh Duy">
             </div>
-          </div>
-        </a>
+            <div class="org-info">
+              <h3>Khánh Duy</h3>
+              <span class="org-role">Frontend</span>
+            </div>
+          </a>
 
-        <!-- Member 6: Trần Trung Kiên -->
-        <a href="members/tran-trung-kien.html" class="team-card" data-animate data-delay="500">
-          <div class="team-card-image">
-            <img src="https://i.pravatar.cc/400?img=14" alt="Trần Trung Kiên">
-            <div class="team-card-overlay"></div>
-          </div>
-          <div class="team-card-content">
-            <h3>Trần Trung Kiên</h3>
-            <span class="team-card-role">Fullstack Developer</span>
-            <p>Fullstack Developer tại Nemark. Expertise về React, Next.js, Cypress. Kinh nghiệm TECHLEAD với clients
-              Thụy Điển.</p>
-            <div class="team-card-skills">
-              <span class="skill-tag">React</span>
-              <span class="skill-tag">Next.js</span>
-              <span class="skill-tag">Cypress</span>
+          <!-- Member 4: Quang -->
+          <a href="members/nguyen-dinh-quang.html" class="org-node" data-animate data-delay="250">
+            <div class="org-avatar">
+              <img src="quang.jpg" alt="Nguyễn Đình Quang">
             </div>
-          </div>
-        </a>
+            <div class="org-info">
+              <h3>Đình Quang</h3>
+              <span class="org-role">Software Dev</span>
+            </div>
+          </a>
 
-        <!-- Member 7: Vũ Công Thắng -->
-        <a href="members/vu-cong-thang.html" class="team-card" data-animate data-delay="600">
-          <div class="team-card-image">
-            <img src="https://i.pravatar.cc/400?img=15" alt="Vũ Công Thắng">
-            <div class="team-card-overlay"></div>
-          </div>
-          <div class="team-card-content">
-            <h3>Vũ Công Thắng</h3>
-            <span class="team-card-role">Backend .NET Developer</span>
-            <p>Backend Developer với expertise về ASP.NET, Java và PHP. Intern tại FPT Software Academy.</p>
-            <div class="team-card-skills">
-              <span class="skill-tag">ASP.NET</span>
-              <span class="skill-tag">Java</span>
-              <span class="skill-tag">SQL Server</span>
+          <!-- Member 5: Kiên -->
+          <a href="members/tran-trung-kien.html" class="org-node" data-animate data-delay="300">
+            <div class="org-avatar">
+              <img src="https://i.pravatar.cc/400?img=14" alt="Trần Trung Kiên">
             </div>
-          </div>
-        </a>
+            <div class="org-info">
+              <h3>Trung Kiên</h3>
+              <span class="org-role">Fullstack</span>
+            </div>
+          </a>
+
+          <!-- Member 6: Thắng -->
+          <a href="members/vu-cong-thang.html" class="org-node" data-animate data-delay="350">
+            <div class="org-avatar">
+              <img src="thang.jpg" alt="Vũ Công Thắng">
+            </div>
+            <div class="org-info">
+              <h3>Công Thắng</h3>
+              <span class="org-role">Backend .NET</span>
+            </div>
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -249,52 +209,82 @@
 
       <div class="skills-grid">
         <div class="skill-item" data-animate>
-          <div class="skill-icon">⚛️</div>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+          </div>
           <span class="skill-name">React</span>
         </div>
         <div class="skill-item" data-animate data-delay="50">
-          <div class="skill-icon">📗</div>
-          <span class="skill-name">Vue.js</span>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js">
+          </div>
+          <span class="skill-name">Next.js</span>
         </div>
         <div class="skill-item" data-animate data-delay="100">
-          <div class="skill-icon">🟢</div>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+          </div>
           <span class="skill-name">Node.js</span>
         </div>
         <div class="skill-item" data-animate data-delay="150">
-          <div class="skill-icon">🐍</div>
-          <span class="skill-name">Python</span>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg"
+              alt="Angular">
+          </div>
+          <span class="skill-name">Angular</span>
         </div>
         <div class="skill-item" data-animate data-delay="200">
-          <div class="skill-icon">☕</div>
-          <span class="skill-name">Java</span>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg"
+              alt=".NET Core">
+          </div>
+          <span class="skill-name">.NET Core</span>
         </div>
         <div class="skill-item" data-animate data-delay="250">
-          <div class="skill-icon">🔷</div>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+              alt="TypeScript">
+          </div>
           <span class="skill-name">TypeScript</span>
         </div>
         <div class="skill-item" data-animate data-delay="300">
-          <div class="skill-icon">🐘</div>
-          <span class="skill-name">PostgreSQL</span>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+          </div>
+          <span class="skill-name">Java</span>
         </div>
         <div class="skill-item" data-animate data-delay="350">
-          <div class="skill-icon">🍃</div>
-          <span class="skill-name">MongoDB</span>
+          <div class="skill-icon">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"
+              alt="SQL Server">
+          </div>
+          <span class="skill-name">SQL Server</span>
         </div>
         <div class="skill-item" data-animate data-delay="400">
-          <div class="skill-icon">🐳</div>
-          <span class="skill-name">Docker</span>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+          </div>
+          <span class="skill-name">MongoDB</span>
         </div>
         <div class="skill-item" data-animate data-delay="450">
-          <div class="skill-icon">☸️</div>
-          <span class="skill-name">Kubernetes</span>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">
+          </div>
+          <span class="skill-name">Docker</span>
         </div>
         <div class="skill-item" data-animate data-delay="500">
-          <div class="skill-icon">☁️</div>
-          <span class="skill-name">AWS</span>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
+              alt="Tailwind CSS">
+          </div>
+          <span class="skill-name">Tailwind</span>
         </div>
         <div class="skill-item" data-animate data-delay="550">
-          <div class="skill-icon">📱</div>
-          <span class="skill-name">React Native</span>
+          <div class="skill-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+          </div>
+          <span class="skill-name">Git</span>
         </div>
       </div>
     </div>
